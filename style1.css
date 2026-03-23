@@ -1,0 +1,77 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+    background: white;
+    width: 300px;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Image */
+.card-img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+}
+
+/* Message */
+.message {
+    background: #eee;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Sections */
+.real {
+    background: #ffe6e6;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.scam {
+    background: #ffcccc;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Tips */
+.tips {
+    background: lightgreen;
+    padding: 20px;
+    margin: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+/* Hover */
+.card:hover {
+    transform: scale(1.05);
+}
